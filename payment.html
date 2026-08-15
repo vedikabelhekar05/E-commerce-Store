@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="Stylesheet" href="payment.css">
+    <title>Payment</title>
+</head>
+<body>
+
+
+    <form>
+
+        <h2>Select Payment Method</h2>
+
+        <label>
+        
+            <input type="radio" name="payment" value="phonepe" required>
+            <img id="img" src="C:\Users\LENOVO\OneDrive\Apps\Pictures\Desktop\e-commerse\phonepay.png">
+            PhonePe
+        </label>
+        <br><br>
+
+        <label>
+            <input type="radio" name="payment" value="gpay">
+            <img id="img" src="C:\Users\LENOVO\OneDrive\Apps\Pictures\Desktop\e-commerse\Gpay.png">
+            Google Pay
+        </label>
+        <br><br>
+
+        <label>
+            <input type="radio" name="payment" value="paytm">
+                        <img id="img" src="C:\Users\LENOVO\OneDrive\Apps\Pictures\Desktop\e-commerse\paytm.png">
+
+            Paytm
+        </label>
+        <br><br>
+
+        <label>
+            <input type="radio" name="payment" value="amazonpay">
+                        <img id="img" src="C:\Users\LENOVO\OneDrive\Apps\Pictures\Desktop\e-commerse\amazonpay.png">
+
+            Amazon Pay
+        </label>
+        <br><br>
+
+        <label>
+            <input type="radio" name="payment" value="upi">
+            Other UPI App
+        </label>
+        <br><br>
+
+        <label>
+            <input type="radio" name="payment" value="card">
+            <img id="img" src="C:\Users\LENOVO\OneDrive\Apps\Pictures\Desktop\e-commerse\card.png">
+
+            Debit / Credit Card
+        </label>
+        <br><br>
+
+        <label>
+            <input type="radio" name="payment" value="netbanking">
+            <img id="img" src="C:\Users\LENOVO\OneDrive\Apps\Pictures\Desktop\e-commerse\nb.png">
+
+            Net Banking
+        </label>
+        <br><br>
+
+        <label>
+            <input type="radio" name="payment" value="cod">
+            <img id="img" src="C:\Users\LENOVO\OneDrive\Apps\Pictures\Desktop\e-commerse\cod.png">
+
+            Cash on Delivery
+        </label>
+
+        <hr>
+
+        <h2>Delivery Address</h2>
+
+        <textarea
+            rows="5"
+            cols="50"
+            placeholder="Enter your delivery address..."
+            required></textarea>
+
+        <br><br>
+
+        <button type="button" onclick="window.location.href='Complete.html'">Place Order</button>
+
+    </form>
+
+</body>
+</html>
